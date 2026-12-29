@@ -15,7 +15,7 @@ Here is my PCB! This PCB was designed in KiCAD.
 
 Schematic:
 
-<img width="3508" height="2480" alt="image" src="https://github.com/user-attachments/assets/fdee61f6-0786-4a1b-a77f-cbe217770ccb" />
+<img width="1712" height="1204" alt="image" src="https://github.com/user-attachments/assets/8c3e1b91-f600-4f3e-b3e3-687317ef0e21" />
 
 Top View (3d render):
 
@@ -67,26 +67,33 @@ Here are steps to flash a file to the MCU!
 
 All SMD parts utilize 0402 passives to minimize board surface area. JLCPCB / LCSC part numbers are included below for reference.
 
-| Item | Component / Description | Qty | Designators | Footprint | JLCPCB Part # | Unit Price (USD) |
-| :--- | :--- | :---: | :--- | :--- | :--- | :--- |
-| 1 | RP2040 Microcontroller | 1 | `U1` | `QFN-56_L7.0-W7.0-P0.4` | `C2040` | $0.70 |
-| 2 | P25Q16SH-UXH-IR (16Mbit Flash) | 1 | `U3` | `USON8_L3.0-W2.0-P0.5` | `C7466821` | $0.15 |
-| 3 | MCP1700T-3302E/TT (3.3V LDO) | 1 | `U2` | `SOT-23` | `C39051` | $0.44 |
-| 4 | HC-TYPE-C-16P-01A (USB-C) | 1 | `J1` | `USB_C_Receptacle_16P` | `C2894897` | $0.25 |
-| 5 | Crystal_GND24 (12MHz Crystal) | 1 | `Y1` | `SMD_4P-L3.2-W2.5` | `C9002` | $0.09 |
-| 6 | TS-1088 Tactile Switch | 1 | `SW1` | `SW-SMD_L3.9-W3.0-P4.45` | `C720477` | $0.05 |
-| 7 | Header Male 2.54mm 1x20 | 2 | `J2, J3` | `PinHeader_1x20_P2.54mm` | `C50981` | $0.10 |
-| 8 | Header Male 2.54mm 1x3 | 1 | `H1` | `HDR-TH_3P-P2.54mm` | `C2937625` | $0.03 |
-| 9 | 100nF Capacitor | 11 | `C2-C9, C11, C12, C17` | `C_0402` | `C1525` | $0.002 |
-| 10 | 1uF Capacitor | 2 | `C1, C10` | `C_0402` | `C29266` | $0.003 |
-| 11 | 10uF Capacitor | 2 | `C13, C14` | `C_0402` | `C15525` | $0.015 |
-| 12 | 33pF Load Capacitor | 2 | `C15, C16` | `C_0402` | `C107005` | $0.002 |
-| 13 | 5.1k Resistor | 2 | `R1, R2` | `R_0402` | `C25905` | $0.001 |
-| 14 | 27Ω Resistor | 2 | `R5, R6` | `R_0402` | `C2909343` | $0.001 |
-| 15 | 1k Resistor | 2 | `R4, R7` | `R_0402` | `C11702` | $0.001 |
-| 16 | 10k Resistor | 1 | `R3` | `R_0402` | `C25744` | $0.001 |
-| 17 | Tuozhan Red LED (1.91V) | 1 | `D1` | `LED_0603` | `C7496820` | $0.003 |
-| 18 | 150Ω Resistor | 1 | `R8` | `R_0402` | `C25082` | $0.001 |
+## BOM
+
+All SMD parts utilize 0402 passives to minimize board surface area.
+
+| Item | Component / Description | Qty | Designators | Footprint | JLCPCB Part # | Links | Unit Price (USD) | Line Cost (USD) |
+| :--- | :--- | :---: | :--- | :--- | :--- | :--- | :---: | :---: |
+| 1 | RP2040 Microcontroller | 1 | `U1` | `QFN-56_L7.0-W7.0-P0.4` | `C2040` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C2040) · [LCSC](https://www.lcsc.com/search?q=C2040) | $1.0849 | $1.0849 |
+| 2 | P25Q16SH-UXH-IR (16Mbit Flash) | 1 | `U3` | `USON8_L3.0-W2.0-P0.5` | `C7466821` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C7466821) · [LCSC](https://www.lcsc.com/search?q=C7466821) | $0.4412 | $0.4412 |
+| 3 | MCP1700T-3302E/TT (3.3V LDO) | 1 | `U2` | `SOT-23` | `C39051` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C39051) · [LCSC](https://www.lcsc.com/search?q=C39051) | $0.4445 | $0.4445 |
+| 4 | HC-TYPE-C-16P-01A (USB-C) | 1 | `J1` | `USB_C_Receptacle_16P` | `C2894897` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C2894897) · [LCSC](https://www.lcsc.com/search?q=C2894897) | $0.1084 | $0.1084 |
+| 5 | Crystal_GND24 (12MHz Crystal) | 1 | `Y1` | `SMD_4P-L3.2-W2.5` | `C9002` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C9002) · [LCSC](https://www.lcsc.com/search?q=C9002) | $0.0938 | $0.0938 |
+| 6 | TS-1088 Tactile Switch | 1 | `SW1` | `SW-SMD_L3.9-W3.0-P4.45` | `C720477` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C720477) · [LCSC](https://www.lcsc.com/search?q=C720477) | $0.0504 | $0.0504 |
+| 7 | Header Male 2.54mm 1x20 | 2 | `J2, J3` | `PinHeader_1x20_P2.54mm` | `C50981` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C50981) · [LCSC](https://www.lcsc.com/search?q=C50981) | $0.1697 | $0.3394 |
+| 8 | Header Male 2.54mm 1x3 | 1 | `H1` | `HDR-TH_3P-P2.54mm` | `C2937625` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C2937625) · [LCSC](https://www.lcsc.com/search?q=C2937625) | $0.0193 | $0.0193 |
+| 9 | 100nF Capacitor | 11 | `C2-C9, C11, C12, C17` | `C_0402` | `C1525` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C1525) · [LCSC](https://www.lcsc.com/search?q=C1525) | $0.0021 | $0.0231 |
+| 10 | 1uF Capacitor | 2 | `C1, C10` | `C_0402` | `C29266` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C29266) · [LCSC](https://www.lcsc.com/search?q=C29266) | $0.0024 | $0.0048 |
+| 11 | 10uF Capacitor | 2 | `C13, C14` | `C_0402` | `C15525` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C15525) · [LCSC](https://www.lcsc.com/search?q=C15525) | $0.0137 | $0.0274 |
+| 12 | 33pF Load Capacitor | 2 | `C15, C16` | `C_0402` | `C107005` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C107005) · [LCSC](https://www.lcsc.com/search?q=C107005) | $0.0015 | $0.0030 |
+| 13 | 5.1k Resistor | 2 | `R1, R2` | `R_0402` | `C25905` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C25905) · [LCSC](https://www.lcsc.com/search?q=C25905) | $0.0008 | $0.0016 |
+| 14 | 27Ω Resistor | 2 | `R5, R6` | `R_0402` | `C2909343` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C2909343) · [LCSC](https://www.lcsc.com/search?q=C2909343) | $0.0008 | $0.0016 |
+| 15 | 1k Resistor | 2 | `R4, R7` | `R_0402` | `C11702` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C11702) · [LCSC](https://www.lcsc.com/search?q=C11702) | $0.0009 | $0.0018 |
+| 16 | 10k Resistor | 1 | `R3` | `R_0402` | `C25744` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C25744) · [LCSC](https://www.lcsc.com/search?q=C25744) | $0.0009 | $0.0009 |
+| 17 | Tuozhan Red LED (1.91V) | 1 | `D1` | `LED_0603` | `C7496820` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C7496820) · [LCSC](https://www.lcsc.com/search?q=C7496820) | $0.0030 | $0.0030 |
+| 18 | 150Ω Resistor | 1 | `R8` | `R_0402` | `C25082` | [JLCPCB](https://jlcpcb.com/parts/componentSearch?searchTxt=C25082) · [LCSC](https://www.lcsc.com/search?q=C25082) | $0.0010 | $0.0010 |
+| **Total** | — | **35** | — | — | — | — | — | **$2.6501** |
+
+**Total Cost:** **$2.65 USD**
 ### Prices on JLCPCB:
 NOTE: THESE PRICES DO NOT CONTAIN TAXES
 
